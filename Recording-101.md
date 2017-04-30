@@ -16,3 +16,5 @@ Now, let's start recording!
 6. Check the "Display Output" box if you want to see the result while capturing (RECOMMENDED)
 7. Press OK and you should see what's being recorded if "Display Output" was selected
 8. Press STOP button to stop recording, everything will be stored automatically.
+
+Do not forget to set back your IP to automatic when leaving CAR!
